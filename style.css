@@ -193,6 +193,24 @@ ol.pub-list {
   font-style: italic;
 }
 
+/* Top venue badge */
+.venue-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 1px 6px;
+  border-radius: 3px;
+  margin-left: 6px;
+  vertical-align: middle;
+  position: relative;
+  top: -1px;
+}
+.badge-isca  { background: #dbeafe; color: #1e40af; }
+.badge-micro { background: #ede9fe; color: #5b21b6; }
+.badge-hpca  { background: #d1fae5; color: #065f46; }
+.badge-asplos{ background: #fef3c7; color: #92400e; }
+
 .me {
   font-weight: 600;
   color: #111;
