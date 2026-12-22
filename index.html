@@ -3,468 +3,225 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sangpyo Kim - Computer Architecture Researcher</title>
+  <title>Sangpyo Kim</title>
+  <meta name="description" content="Sangpyo Kim — Computer architecture researcher specializing in GPU acceleration and hardware accelerators for cryptographic computing.">
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <!-- Header / Navigation -->
-  <header class="header">
-    <div class="header-inner">
-      <a href="#" class="logo">Sangpyo Kim</a>
-      <nav class="nav">
-        <a href="#about" class="nav-link active" data-tab="about">About</a>
-        <a href="#research" class="nav-link" data-tab="research">Research</a>
-        <a href="#publications" class="nav-link" data-tab="publications">Publications</a>
-        <a href="#bio" class="nav-link" data-tab="bio">Bio</a>
-      </nav>
+<div class="page">
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="profile-row">
+      <img src="assets/profile.jpg" alt="Sangpyo Kim" class="profile-photo" onerror="this.src='assets/profile.svg'">
+      <div class="profile-info">
+        <h1 class="name">Sangpyo Kim <span class="name-kr">김상표</span></h1>
+        <p class="position">Software Engineer, CryptoLab Inc.</p>
+        <p class="affil">Ph.D. in Intelligence and Information, Seoul National University</p>
+        <p class="advisor">Advisor: <a href="https://hpcs.snu.ac.kr" target="_blank">Prof. Jung Ho Ahn</a></p>
+        <ul class="contact-links">
+          <li><a href="mailto:vnb987@gmail.com">vnb987@gmail.com</a></li>
+          <li><a href="https://scholar.google.com/citations?user=0oS7s4gAAAAJ&hl=en" target="_blank">Google Scholar</a></li>
+          <li><a href="https://github.com/vnb987" target="_blank">GitHub</a></li>
+        </ul>
+      </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <!-- Animated circuit board background -->
-    <canvas id="circuit-canvas"></canvas>
-    <div class="hero-content">
-      <div class="hero-photo">
-        <img src="assets/profile.jpg" alt="Sangpyo Kim" onerror="this.src='assets/profile.svg'">
-      </div>
-      <div class="hero-text">
-        <h1>Sangpyo Kim <span class="hero-name-kr">김상표</span></h1>
-        <p class="hero-title">Computer Architecture Researcher</p>
-        <p class="hero-subtitle">PhD, Seoul National University</p>
-        <p class="hero-tagline">Accelerating cryptographic primitives through architecture-centric design</p>
-        <div class="hero-links">
-          <a href="mailto:vnb987@gmail.com" class="hero-btn"><i class="fas fa-envelope"></i> Email</a>
-          <a href="https://scholar.google.com/citations?user=0oS7s4gAAAAJ&hl=en" class="hero-btn" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
-          <a href="https://github.com/vnb987" class="hero-btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <main>
 
-  <!-- Main Content -->
-  <main class="main-content">
+    <!-- Bio -->
+    <section class="section">
+      <p class="bio">
+        I received my Ph.D. from the Department of Intelligence and Information at Seoul National University in September 2025.
+        I am currently a software engineer at CryptoLab Inc., where I lead hardware-aware optimization of the GPU library HEaaN2.
+      </p>
+      <p class="bio">
+        My research interests lie in <strong>GPU acceleration</strong> and the design of <strong>application-specific accelerators</strong>
+        informed by profiling and performance analysis of conventional computing platforms.
+        I pursue a bidirectional approach: understanding hardware constraints to reshape algorithms,
+        and understanding algorithmic structure to design better hardware.
+        My primary application domain is cryptographic computing, including
+        homomorphic encryption (HE/FHE), private information retrieval (PIR), and zero-knowledge proofs.
+        I have authored publications with a cumulative citation count exceeding 1,000.
+      </p>
+    </section>
 
-    <!-- About Tab -->
-    <section id="about" class="tab-content active">
-      <div class="container">
-        <div class="section-header">
-          <h2>About Me</h2>
-          <div class="section-line"></div>
-        </div>
+    <hr>
 
-        <div class="about-grid">
-          <div class="about-text">
-            <p>
-              I received my PhD from the Department of Intelligence and Information at
-              <strong>Seoul National University</strong> in September 2025, advised by
-              <a href="https://search.snu.ac.kr/search?siteId=&query=jung+ho+ahn" target="_blank">Professor Jung Ho Ahn</a>.
-              I am currently a Software Engineer at <strong>CryptoLab Inc.</strong>, where I lead GPU code optimization for
-              homomorphic encryption libraries.
-            </p>
-            <p>
-              My research interests lie in <strong>GPU acceleration</strong> and the design of
-              <strong>application-specific accelerators</strong> informed by profiling and performance analysis
-              of conventional computing platforms. I primarily focus on accelerating cryptographic primitives,
-              including homomorphic encryption, private information retrieval, and zero-knowledge proofs.
-            </p>
-            <p>
-              I have authored numerous publications in top-tier computer architecture venues (ISCA, HPCA, MICRO),
-              with a cumulative citation count exceeding <strong>1,000</strong>.
-            </p>
-          </div>
+    <!-- Research Interests -->
+    <section class="section">
+      <h2 class="section-title">Research Interests</h2>
+      <ul class="research-list">
+        <li>GPU Architecture &amp; Acceleration for Cryptographic Workloads</li>
+        <li>Application-Specific Accelerator Design (ASIC/Chiplet)</li>
+        <li>Fully Homomorphic Encryption (FHE) &mdash; Bootstrapping, NTT, Key Operations</li>
+        <li>Private Information Retrieval (PIR)</li>
+        <li>Hardware/Software Co-design for Privacy-Preserving Computing</li>
+      </ul>
+    </section>
 
-          <div class="about-sidebar">
-            <div class="info-card">
-              <h3><i class="fas fa-briefcase"></i> Current Position</h3>
-              <p>Software Engineer<br>CryptoLab Inc. (Sep. 2025 &ndash; Present)</p>
-            </div>
+    <hr>
 
-            <div class="info-card">
-              <h3><i class="fas fa-tools"></i> Skills</h3>
-              <div class="skill-tags">
-                <span class="tag">C/C++</span>
-                <span class="tag">CUDA</span>
-                <span class="tag">Verilog</span>
-                <span class="tag">Python</span>
-                <span class="tag">Nsight Compute</span>
-                <span class="tag">VTune</span>
-              </div>
-            </div>
+    <!-- Publications -->
+    <section class="section">
+      <h2 class="section-title">Publications</h2>
+      <p class="section-note">* denotes co-first authorship. <a href="https://scholar.google.com/citations?user=0oS7s4gAAAAJ&hl=en" target="_blank">Google Scholar</a></p>
 
-            <div class="info-card">
-              <h3><i class="fas fa-envelope"></i> Contact</h3>
-              <p>
-                <a href="mailto:vnb987@gmail.com">vnb987@gmail.com</a><br>
-                +82 10-9127-4488
-              </p>
-            </div>
-          </div>
+      <ol class="pub-list" reversed>
+
+        <li class="pub">
+          <p class="pub-title">A Five-Year Journey to Accelerate Homomorphic Encryption with GPUs, Demonstrated by Sub-25ms CNN Inference</p>
+          <p class="pub-authors">Wonseok Choi<sup>*</sup>, <span class="me">Sangpyo Kim</span><sup>*</sup>, Hyesung Ji, Jung Ho Ahn</p>
+          <p class="pub-venue"><em>IEEE Micro</em>, 2026 (to appear)</p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">IVE: An Accelerator for Single-Server Private Information Retrieval Using Versatile Processing Elements</p>
+          <p class="pub-authors"><span class="me">Sangpyo Kim</span>, Hyesung Ji, Jongmin Kim, Wonseok Choi, Jaiyoung Park, Jung Ho Ahn</p>
+          <p class="pub-venue"><em>IEEE International Symposium on High-Performance Computer Architecture</em> (HPCA), 2026</p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">Unlocking Private Computation at Scale: The Acceleration of Homomorphic Encryption</p>
+          <p class="pub-authors">Jaiyoung Park, <span class="me">Sangpyo Kim</span>, Jongmin Kim, Jung Ho Ahn</p>
+          <p class="pub-venue"><em>Computer</em>, 2025 &middot; <a href="https://doi.org/10.1109/MC.2024.3505927" target="_blank">DOI</a></p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">Anaheim: Architecture and Algorithms for Processing Fully Homomorphic Encryption in Memory</p>
+          <p class="pub-authors">Jongmin Kim, Sungmin Yun, Hyesung Ji, Wonseok Choi, <span class="me">Sangpyo Kim</span>, Jung Ho Ahn</p>
+          <p class="pub-venue"><em>IEEE International Symposium on High-Performance Computer Architecture</em> (HPCA), 2025</p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">The New LLM Bottleneck: A Systems Perspective on Latent Attention and Mixture-of-Experts</p>
+          <p class="pub-authors">Sungmin Yun, Seonyong Park, Hwayong Nam, Younjoo Lee, Gunjun Lee, Kwanhee Kyung, <span class="me">Sangpyo Kim</span>, Nam Sung Kim, Jongmin Kim, Hyungyo Kim, Juhwan Cho, Seungmin Baek, Jung Ho Ahn</p>
+          <p class="pub-venue">arXiv preprint, 2024 &middot; <a href="https://arxiv.org/abs/2501.07563" target="_blank">arXiv</a></p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">Accelerating Programmable Bootstrapping Targeting Contemporary GPU Microarchitecture</p>
+          <p class="pub-authors">Hyesung Ji, <span class="me">Sangpyo Kim</span>, Jaewan Choi, Jung Ho Ahn</p>
+          <p class="pub-venue"><em>IEEE Computer Architecture Letters</em> (CAL), 2024 &middot; <a href="https://doi.org/10.1109/LCA.2024.3486571" target="_blank">DOI</a></p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">CiFHER: A Chiplet-Based FHE Accelerator with a Resizable Structure</p>
+          <p class="pub-authors"><span class="me">Sangpyo Kim</span>, Jongmin Kim, Jaeyoung Choi, Jung Ho Ahn</p>
+          <p class="pub-venue"><em>IEEE International Symposium on Secure and Private Execution Environment Design</em> (SEED), 2024 &middot; <a href="https://doi.org/10.1109/SEED62401.2024.00014" target="_blank">DOI</a></p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">HyPHEN: A Hybrid Packing Method and Optimizations for Homomorphic Encryption-Based Neural Networks</p>
+          <p class="pub-authors">Donghwan Kim, Jaiyoung Park, Jongmin Kim, <span class="me">Sangpyo Kim</span>, Jung Ho Ahn</p>
+          <p class="pub-venue"><em>IEEE Access</em>, 2023 &middot; <a href="https://doi.org/10.1109/ACCESS.2023.3346482" target="_blank">DOI</a></p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">SHARP: A Short-Word Hierarchical Accelerator for Robust and Practical Fully Homomorphic Encryption</p>
+          <p class="pub-authors">Jongmin Kim, <span class="me">Sangpyo Kim</span>, Jaewan Choi, Jaiyoung Park, Donghwan Kim, Jung Ho Ahn</p>
+          <p class="pub-venue"><em>ACM/IEEE International Symposium on Computer Architecture</em> (ISCA), 2023 &middot; <a href="https://doi.org/10.1145/3579371.3589053" target="_blank">DOI</a></p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">ARK: Fully Homomorphic Encryption Accelerator with Runtime Data Generation and Inter-Operation Key Reuse</p>
+          <p class="pub-authors">Jongmin Kim, Gwangho Lee, <span class="me">Sangpyo Kim</span>, Gina Sohn, John Kim, Minsoo Rhu, Jung Ho Ahn</p>
+          <p class="pub-venue"><em>IEEE/ACM International Symposium on Microarchitecture</em> (MICRO), 2022 &middot; <a href="https://doi.org/10.1109/MICRO56248.2022.00033" target="_blank">DOI</a></p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">BTS: An Accelerator for Bootstrappable Fully Homomorphic Encryption</p>
+          <p class="pub-authors"><span class="me">Sangpyo Kim</span>, Jongmin Kim, Michael Jaemin Kim, Wonkyung Jung, John Kim, Minsoo Rhu, Jung Ho Ahn</p>
+          <p class="pub-venue"><em>ACM/IEEE International Symposium on Computer Architecture</em> (ISCA), 2022 &middot; <a href="https://doi.org/10.1145/3470496.3527415" target="_blank">DOI</a>
+          <br><span class="pub-note">Finalist, Intel Hardware Security Academic Awards 2024 &middot; 246 citations</span></p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">Over 100x Faster Bootstrapping in Fully Homomorphic Encryption through Memory-Centric Optimization with GPUs</p>
+          <p class="pub-authors">Wonkyung Jung, <span class="me">Sangpyo Kim</span>, Jung Ho Ahn, Jung Hee Cheon, Younho Lee</p>
+          <p class="pub-venue"><em>IACR Transactions on Cryptographic Hardware and Embedded Systems</em> (TCHES), 2021 &middot; <a href="https://doi.org/10.46586/tches.v2021.i4.70-92" target="_blank">DOI</a>
+          <br><span class="pub-note">261 citations</span></p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">Accelerating Fully Homomorphic Encryption through Architecture-Centric Analysis and Optimization</p>
+          <p class="pub-authors">Wonkyung Jung, Eojin Lee, <span class="me">Sangpyo Kim</span>, Jongmin Kim, Namhoon Kim, Keewoo Lee, Chohong Min, Jung Hee Cheon, Jung Ho Ahn</p>
+          <p class="pub-venue"><em>IEEE Access</em>, 2021 &middot; <a href="https://doi.org/10.1109/ACCESS.2021.3097507" target="_blank">DOI</a></p>
+        </li>
+
+        <li class="pub">
+          <p class="pub-title">Accelerating Number Theoretic Transformations for Bootstrappable Homomorphic Encryption on GPUs</p>
+          <p class="pub-authors"><span class="me">Sangpyo Kim</span>, Wonkyung Jung, Jaiyoung Park, Jung Ho Ahn</p>
+          <p class="pub-venue"><em>IEEE International Symposium on Workload Characterization</em> (IISWC), 2020 &middot; <a href="https://doi.org/10.1109/IISWC50251.2020.00019" target="_blank">DOI</a>
+          <br><span class="pub-note">103 citations</span></p>
+        </li>
+
+      </ol>
+    </section>
+
+    <hr>
+
+    <!-- Experience -->
+    <section class="section">
+      <h2 class="section-title">Experience</h2>
+      <div class="cv-entry">
+        <div class="cv-meta">Sep. 2025 &ndash; Present</div>
+        <div class="cv-body">
+          <strong>Software Engineer</strong>, CryptoLab Inc.<br>
+          Hardware-aware optimization of the GPU library HEaaN2. GPU kernel profiling and optimization for newly adopted homomorphic encryption algorithms.
         </div>
       </div>
     </section>
 
-    <!-- Research Tab -->
-    <section id="research" class="tab-content">
-      <div class="container">
-        <div class="section-header">
-          <h2>Research Interests</h2>
-          <div class="section-line"></div>
+    <hr>
+
+    <!-- Education -->
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="cv-entry">
+        <div class="cv-meta">2019 &ndash; 2025</div>
+        <div class="cv-body">
+          <strong>Ph.D.</strong>, Department of Intelligence and Information<br>
+          Seoul National University (SNU) &middot; GPA 3.97/4.3<br>
+          Advisor: Prof. Jung Ho Ahn
         </div>
-
-        <div class="research-summary">
-          <div class="research-summary-text">
-            <h3>Hardware &harr; Algorithm Co-Evolution</h3>
-            <p>
-              I believe the best performance breakthroughs come from understanding both sides of the stack.
-              My research pursues two tightly coupled directions:
-            </p>
-          </div>
-          <div class="research-loop">
-            <div class="loop-card loop-hw">
-              <div class="loop-label"><i class="fas fa-microchip"></i> Hardware for Algorithm</div>
-              <p>Profiling algorithmic workloads to uncover bottlenecks, then designing
-                <strong>accelerator architectures</strong> and <strong>GPU optimizations</strong>
-                tailored to the computation's unique characteristics.</p>
-            </div>
-            <div class="loop-arrows">
-              <span class="loop-arrow-down"><i class="fas fa-arrow-down"></i></span>
-              <span class="loop-arrow-up"><i class="fas fa-arrow-up"></i></span>
-            </div>
-            <div class="loop-card loop-algo">
-              <div class="loop-label"><i class="fas fa-code"></i> Algorithm for Hardware</div>
-              <p>Leveraging architectural insights to <strong>reshape algorithms</strong> themselves
-                &mdash; restructuring data layouts, reordering operations, and reducing memory footprints
-                so that software and hardware amplify each other.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="research-grid">
-          <div class="research-card">
-            <div class="research-icon">
-              <i class="fas fa-microchip"></i>
-            </div>
-            <h3>Computer Architecture</h3>
-            <p>
-              Designing application-specific accelerators through systematic profiling and
-              performance analysis of conventional computing platforms. Focus on memory-centric
-              optimization and efficient hardware utilization.
-            </p>
-          </div>
-
-          <div class="research-card">
-            <div class="research-icon">
-              <i class="fas fa-lock"></i>
-            </div>
-            <h3>Homomorphic Encryption</h3>
-            <p>
-              Accelerating fully homomorphic encryption (FHE) operations on GPUs and custom ASICs.
-              Proposed BTS, the first bootstrappable FHE accelerator (ISCA 2022, 246 citations).
-            </p>
-          </div>
-
-          <div class="research-card">
-            <div class="research-icon">
-              <i class="fas fa-user-shield"></i>
-            </div>
-            <h3>Privacy-Preserving Computing</h3>
-            <p>
-              Enabling practical privacy-preserving machine learning and private information retrieval
-              through HW/SW co-design. Bridging the gap between theoretical security and real-world
-              deployment.
-            </p>
-          </div>
-
-          <div class="research-card">
-            <div class="research-icon">
-              <i class="fas fa-bolt"></i>
-            </div>
-            <h3>GPU Acceleration</h3>
-            <p>
-              Hardware-aware optimization of cryptographic workloads on modern GPU microarchitectures.
-              Achieved over 100x speedup for FHE bootstrapping through memory-centric GPU optimization.
-            </p>
-          </div>
-        </div>
-
-        <!-- Architecture diagram -->
-        <div class="arch-diagram">
-          <h3>Research Focus: From Algorithm to Silicon</h3>
-          <div class="pipeline">
-            <div class="pipeline-stage">
-              <div class="stage-icon"><i class="fas fa-code"></i></div>
-              <span>Algorithm</span>
-            </div>
-            <div class="pipeline-arrow"><i class="fas fa-arrow-right"></i></div>
-            <div class="pipeline-stage">
-              <div class="stage-icon"><i class="fas fa-chart-bar"></i></div>
-              <span>Profiling</span>
-            </div>
-            <div class="pipeline-arrow"><i class="fas fa-arrow-right"></i></div>
-            <div class="pipeline-stage">
-              <div class="stage-icon"><i class="fas fa-cogs"></i></div>
-              <span>Optimization</span>
-            </div>
-            <div class="pipeline-arrow"><i class="fas fa-arrow-right"></i></div>
-            <div class="pipeline-stage">
-              <div class="stage-icon"><i class="fas fa-microchip"></i></div>
-              <span>Accelerator</span>
-            </div>
-          </div>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-meta">2013 &ndash; 2019</div>
+        <div class="cv-body">
+          <strong>B.S.</strong>, Department of Electrical and Computer Engineering<br>
+          Seoul National University (SNU) &middot; GPA 3.6/4.3
         </div>
       </div>
     </section>
 
-    <!-- Publications Tab -->
-    <section id="publications" class="tab-content">
-      <div class="container">
-        <div class="section-header">
-          <h2>Publications</h2>
-          <div class="section-line"></div>
-        </div>
+    <hr>
 
-        <p class="pub-summary">
-          <i class="fas fa-graduation-cap"></i>
-          Total citations: <strong>1,000+</strong> &nbsp;|&nbsp;
-          <a href="https://scholar.google.com/citations?user=0oS7s4gAAAAJ&hl=en" target="_blank">Google Scholar Profile</a>
-        </p>
-
-        <!-- Selected / First-author publications -->
-        <h3 class="pub-section-title">Selected Publications (First Author)</h3>
-
-        <div class="pub-list">
-          <div class="pub-item highlight">
-            <div class="pub-venue"><span class="venue-badge venue-top">HPCA 2026</span></div>
-            <div class="pub-details">
-              <h4>IVE: An Accelerator for Single-Server Private Information Retrieval Using Versatile Processing Elements</h4>
-              <p class="pub-authors"><strong>Sangpyo Kim</strong>, Hyesung Ji, Jongmin Kim, Wonseok Choi, Jaiyoung Park and Jung Ho Ahn</p>
-              <p class="pub-desc">Introduced techniques to solve memory bandwidth bottlenecks in PIR and proposed a tailored accelerator achieving over three orders of magnitude better throughput than prior hardware solutions.</p>
-            </div>
-          </div>
-
-          <div class="pub-item highlight">
-            <div class="pub-venue"><span class="venue-badge venue-top">ISCA 2022</span></div>
-            <div class="pub-details">
-              <h4><a href="https://doi.org/10.1145/3470496.3527415" target="_blank">BTS: An Accelerator for Bootstrappable Fully Homomorphic Encryption</a></h4>
-              <p class="pub-authors"><strong>Sangpyo Kim</strong>, Jongmin Kim, Michael Jaemin Kim, Wonkyung Jung, John Kim, Minsoo Rhu, Jung Ho Ahn</p>
-              <p class="pub-desc">Proposed memory access time-driven design for FHE acceleration. Finalist for Intel Hardware Security Academic Awards 2024.</p>
-              <span class="citation-badge"><i class="fas fa-quote-right"></i> 246 citations</span>
-            </div>
-          </div>
-
-          <div class="pub-item highlight">
-            <div class="pub-venue"><span class="venue-badge venue-mid">SEED 2024</span></div>
-            <div class="pub-details">
-              <h4><a href="https://doi.org/10.1109/SEED62401.2024.00014" target="_blank">CiFHER: A Chiplet-Based FHE Accelerator with a Resizable Structure</a></h4>
-              <p class="pub-authors"><strong>Sangpyo Kim</strong>, Jongmin Kim, Jaeyoung Choi, Jung Ho Ahn</p>
-              <span class="citation-badge"><i class="fas fa-quote-right"></i> 10 citations</span>
-            </div>
-          </div>
-
-          <div class="pub-item highlight">
-            <div class="pub-venue"><span class="venue-badge venue-mid">IISWC 2020</span></div>
-            <div class="pub-details">
-              <h4><a href="https://doi.org/10.1109/IISWC50251.2020.00019" target="_blank">Accelerating Number Theoretic Transformations for Bootstrappable Homomorphic Encryption on GPUs</a></h4>
-              <p class="pub-authors"><strong>Sangpyo Kim</strong>, Wonkyung Jung, Jaiyoung Park, Jung Ho Ahn</p>
-              <p class="pub-desc">Analyzed computational traits of NTT in HE context. The proposed implementation influenced subsequent GPU-acceleration works.</p>
-              <span class="citation-badge"><i class="fas fa-quote-right"></i> 103 citations</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- All publications -->
-        <h3 class="pub-section-title">All Publications</h3>
-
-        <div class="pub-list">
-          <div class="pub-item">
-            <div class="pub-venue"><span class="venue-badge">IEEE Micro 2026</span></div>
-            <div class="pub-details">
-              <h4>A Five-Year Journey to Accelerate Homomorphic Encryption with GPUs, Demonstrated by Sub-25ms CNN Inference</h4>
-              <p class="pub-authors">Wonseok Choi*, <strong>Sangpyo Kim</strong>*, Hyesung Ji, and Jung Ho Ahn (*Co-first authors)</p>
-              <span class="citation-badge">Accepted (to appear)</span>
-            </div>
-          </div>
-
-          <div class="pub-item">
-            <div class="pub-venue"><span class="venue-badge">arXiv</span></div>
-            <div class="pub-details">
-              <h4><a href="https://arxiv.org/abs/2501.07563" target="_blank">The New LLM Bottleneck: A Systems Perspective on Latent Attention and Mixture-of-Experts</a></h4>
-              <p class="pub-authors">Sungmin Yun, Seonyong Park, Hwayong Nam, Younjoo Lee, Gunjun Lee, Kwanhee Kyung, <strong>Sangpyo Kim</strong>, Nam Sung Kim, Jongmin Kim, Hyungyo Kim, Juhwan Cho, Seungmin Baek, Jung Ho Ahn</p>
-              <span class="citation-badge"><i class="fas fa-quote-right"></i> 6 citations</span>
-            </div>
-          </div>
-
-          <div class="pub-item">
-            <div class="pub-venue"><span class="venue-badge">Computer 2025</span></div>
-            <div class="pub-details">
-              <h4><a href="https://doi.org/10.1109/MC.2024.3505927" target="_blank">Unlocking Private Computation at Scale: The Acceleration of Homomorphic Encryption</a></h4>
-              <p class="pub-authors">Jaiyoung Park, <strong>Sangpyo Kim</strong>, Jongmin Kim, Jung Ho Ahn</p>
-            </div>
-          </div>
-
-          <div class="pub-item">
-            <div class="pub-venue"><span class="venue-badge venue-top">HPCA 2025</span></div>
-            <div class="pub-details">
-              <h4>Anaheim: Architecture and Algorithms for Processing Fully Homomorphic Encryption in Memory</h4>
-              <p class="pub-authors">Jongmin Kim, Sungmin Yun, Hyesung Ji, Wonseok Choi, <strong>Sangpyo Kim</strong>, and Jung Ho Ahn</p>
-              <span class="citation-badge"><i class="fas fa-quote-right"></i> 8 citations</span>
-            </div>
-          </div>
-
-          <div class="pub-item">
-            <div class="pub-venue"><span class="venue-badge">CAL 2024</span></div>
-            <div class="pub-details">
-              <h4><a href="https://doi.org/10.1109/LCA.2024.3486571" target="_blank">Accelerating Programmable Bootstrapping Targeting Contemporary GPU Microarchitecture</a></h4>
-              <p class="pub-authors">Hyesung Ji, <strong>Sangpyo Kim</strong>, Jaewan Choi and Jung Ho Ahn</p>
-              <span class="citation-badge"><i class="fas fa-quote-right"></i> 5 citations</span>
-            </div>
-          </div>
-
-          <div class="pub-item">
-            <div class="pub-venue"><span class="venue-badge">IEEE Access 2023</span></div>
-            <div class="pub-details">
-              <h4><a href="https://doi.org/10.1109/ACCESS.2023.3346482" target="_blank">HyPHEN: A Hybrid Packing Method and Optimizations for Homomorphic Encryption-Based Neural Networks</a></h4>
-              <p class="pub-authors">Donghwan Kim, Jaiyoung Park, Jongmin Kim, <strong>Sangpyo Kim</strong> and Jung Ho Ahn</p>
-              <span class="citation-badge"><i class="fas fa-quote-right"></i> 36 citations</span>
-            </div>
-          </div>
-
-          <div class="pub-item">
-            <div class="pub-venue"><span class="venue-badge venue-top">ISCA 2023</span></div>
-            <div class="pub-details">
-              <h4><a href="https://doi.org/10.1145/3579371.3589053" target="_blank">SHARP: A Short-Word Hierarchical Accelerator for Robust and Practical Fully Homomorphic Encryption</a></h4>
-              <p class="pub-authors">Jongmin Kim, <strong>Sangpyo Kim</strong>, Jaewan Choi, Jaiyoung Park, Donghwan Kim, and Jung Ho Ahn</p>
-              <span class="citation-badge"><i class="fas fa-quote-right"></i> 112 citations</span>
-            </div>
-          </div>
-
-          <div class="pub-item">
-            <div class="pub-venue"><span class="venue-badge venue-top">MICRO 2022</span></div>
-            <div class="pub-details">
-              <h4><a href="https://doi.org/10.1109/MICRO56248.2022.00033" target="_blank">ARK: Fully Homomorphic Encryption Accelerator with Runtime Data Generation and Inter-Operation Key Reuse</a></h4>
-              <p class="pub-authors">Jongmin Kim, Gwangho Lee, <strong>Sangpyo Kim</strong>, Gina Sohn, John Kim, Minsoo Rhu, Jung Ho Ahn</p>
-              <span class="citation-badge"><i class="fas fa-quote-right"></i> 180 citations</span>
-            </div>
-          </div>
-
-          <div class="pub-item">
-            <div class="pub-venue"><span class="venue-badge">TCHES 2021</span></div>
-            <div class="pub-details">
-              <h4><a href="https://doi.org/10.46586/tches.v2021.i4.70-92" target="_blank">Over 100x Faster Bootstrapping in Fully Homomorphic Encryption through Memory-Centric Optimization with GPUs</a></h4>
-              <p class="pub-authors">Wonkyung Jung, <strong>Sangpyo Kim</strong>, Jung Ho Ahn, Jung Hee Cheon, Younho Lee</p>
-              <span class="citation-badge"><i class="fas fa-quote-right"></i> 261 citations</span>
-            </div>
-          </div>
-
-          <div class="pub-item">
-            <div class="pub-venue"><span class="venue-badge">IEEE Access 2021</span></div>
-            <div class="pub-details">
-              <h4><a href="https://doi.org/10.1109/ACCESS.2021.3097507" target="_blank">Accelerating Fully Homomorphic Encryption through Architecture-Centric Analysis and Optimization</a></h4>
-              <p class="pub-authors">Wonkyung Jung, Eojin Lee, <strong>Sangpyo Kim</strong>, Jongmin Kim, Namhoon Kim, Keewoo Lee, Chohong Min, Jung Hee Cheon, Jung Ho Ahn</p>
-              <span class="citation-badge"><i class="fas fa-quote-right"></i> 77 citations</span>
-            </div>
-          </div>
-        </div>
+    <!-- Service -->
+    <section class="section">
+      <h2 class="section-title">Professional Service</h2>
+      <div class="cv-entry">
+        <div class="cv-meta">2026</div>
+        <div class="cv-body">Publication Chair, ISPASS 2026</div>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-meta"></div>
+        <div class="cv-body">Reviewer, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)</div>
       </div>
     </section>
 
-    <!-- Bio Tab -->
-    <section id="bio" class="tab-content">
-      <div class="container">
-        <div class="section-header">
-          <h2>Biography</h2>
-          <div class="section-line"></div>
-        </div>
-
-        <!-- Timeline -->
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-marker current"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">Sep. 2025 &ndash; Present</span>
-              <h3>Software Engineer</h3>
-              <h4>CryptoLab Inc.</h4>
-              <p>
-                Responsible for hardware-aware optimization of the company's latest GPU library, HEaaN2.
-                Profiling existing code to identify major bottlenecks and proposing effective solutions.
-                Leading GPU code optimization efforts for newly adopted algorithms in homomorphic encryption.
-              </p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">2019 &ndash; Sep. 2025</span>
-              <h3>Ph.D. in Intelligence and Information</h3>
-              <h4>Seoul National University (SNU)</h4>
-              <p>
-                Advisor: Professor Jung Ho Ahn<br>
-                GPA: 3.97 / 4.3<br>
-                Focus: Computer architecture, Homomorphic encryption acceleration, HW/SW co-design
-              </p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">2013 &ndash; 2019</span>
-              <h3>B.S. in Electrical and Computer Engineering</h3>
-              <h4>Seoul National University (SNU)</h4>
-              <p>GPA: 3.6 / 4.3</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Activities -->
-        <div class="section-header" style="margin-top: 3rem;">
-          <h2>Professional Activities</h2>
-          <div class="section-line"></div>
-        </div>
-
-        <div class="activities-list">
-          <div class="activity-item">
-            <i class="fas fa-users"></i>
-            <div>
-              <strong>ISPASS 2026</strong> &mdash; Publication Chair
-            </div>
-          </div>
-          <div class="activity-item">
-            <i class="fas fa-pen"></i>
-            <div>
-              <strong>IEEE TCAD</strong> &mdash; Reviewer
-            </div>
-          </div>
-          <div class="activity-item">
-            <i class="fas fa-pen"></i>
-            <div>
-              <strong>IEEE CAL</strong> &mdash; Reviewer
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; 2026 Sangpyo Kim. All rights reserved.</p>
-      <div class="footer-links">
-        <a href="mailto:vnb987@gmail.com"><i class="fas fa-envelope"></i></a>
-        <a href="https://scholar.google.com/citations?user=0oS7s4gAAAAJ&hl=en" target="_blank"><i class="fas fa-graduation-cap"></i></a>
-        <a href="https://github.com/vnb987" target="_blank"><i class="fab fa-github"></i></a>
-      </div>
-    </div>
+  <footer class="site-footer">
+    <p>Sangpyo Kim &middot; <a href="mailto:vnb987@gmail.com">vnb987@gmail.com</a></p>
   </footer>
 
-  <script src="script.js"></script>
+</div>
+
 </body>
 </html>
